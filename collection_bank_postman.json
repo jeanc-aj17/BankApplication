@@ -1,0 +1,773 @@
+{
+    "info": {
+      "_postman_id": "db9f58c1-01a8-4449-a9ad-efae20378ef6",
+      "name": "collection_bank_postman",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+      "_exporter_id": "13633355",
+      "_collection_link": "https://go.postman.co/collection/13633355-db9f58c1-01a8-4449-a9ad-efae20378ef6?source=collection_link"
+    },
+    "item": [
+      {
+        "name": "Client",
+        "item": [
+          {
+            "name": "Obtener cliente por ID",
+            "request": {
+              "method": "GET",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "url": {
+                "raw": "http://localhost:8001/api/clients/1",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8001",
+                "path": [
+                  "api",
+                  "clients",
+                  "1"
+                ]
+              },
+              "description": "Generated from cURL: curl --request GET \\\r\n  --url http://localhost:8001/api/clients/1 \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0'"
+            },
+            "response": []
+          },
+          {
+            "name": "Obtener todos los clientes",
+            "request": {
+              "method": "GET",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "url": {
+                "raw": "http://localhost:8001/api/clients",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8001",
+                "path": [
+                  "api",
+                  "clients"
+                ]
+              },
+              "description": "Generated from cURL: curl --request GET \\\r\n  --url http://localhost:8001/api/clients \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0'"
+            },
+            "response": []
+          },
+          {
+            "name": "Crear cliente",
+            "request": {
+              "method": "POST",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "body": {
+                "mode": "raw",
+                "raw": "{\r\n    \"name\": \"Adonis klen\",\r\n    \"gender\": \"Masculino\",\r\n    \"age\": 25,\r\n    \"dni\": \"09987654321\",\r\n    \"address\": \"AV. Y y Bogota\",\r\n    \"phone\": \"099999999900\",\r\n    \"password\": \"1230123\",\r\n    \"active\": true\r\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "http://localhost:8001/api/clients",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8001",
+                "path": [
+                  "api",
+                  "clients"
+                ]
+              },
+              "description": "Generated from cURL: curl --request POST \\\r\n  --url http://localhost:8001/api/clients \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0' \\\r\n  --data '{\r\n    \"name\": \"Adonis klen\",\r\n    \"gender\": \"Masculino\",\r\n    \"age\": 25,\r\n    \"dni\": \"09987654321\",\r\n    \"address\": \"AV. Y y Bogota\",\r\n    \"phone\": \"099999999900\",\r\n    \"password\": \"1230123\",\r\n    \"active\": true\r\n}'"
+            },
+            "response": []
+          },
+          {
+            "name": "Actualizar cliente completo",
+            "request": {
+              "method": "PUT",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "body": {
+                "mode": "raw",
+                "raw": "{\r\n    \"name\": \"Adonis klen 2\",\r\n    \"gender\": \"Masculino2\",\r\n    \"age\": 26,\r\n    \"dni\": \"09987654111\",\r\n    \"address\": \"AV. Y y Bogota2\",\r\n    \"phone\": \"099999991111\",\r\n    \"password\": \"1231111\",\r\n    \"active\": true\r\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "http://localhost:8001/api/clients/1",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8001",
+                "path": [
+                  "api",
+                  "clients",
+                  "1"
+                ]
+              },
+              "description": "Generated from cURL: curl --request PUT \\\r\n  --url http://localhost:8001/api/clients/1 \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0' \\\r\n  --data '{\r\n    \"name\": \"Adonis klen 2\",\r\n    \"gender\": \"Masculino2\",\r\n    \"age\": 26,\r\n    \"dni\": \"09987654111\",\r\n    \"address\": \"AV. Y y Bogota2\",\r\n    \"phone\": \"099999991111\",\r\n    \"password\": \"1231111\",\r\n    \"active\": true\r\n}'"
+            },
+            "response": []
+          },
+          {
+            "name": "Actualizacion parcial",
+            "request": {
+              "method": "PATCH",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "body": {
+                "mode": "raw",
+                "raw": "{\r\n    \"phone\": \"099992221111\"\r\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "http://localhost:8001/api/clients/1",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8001",
+                "path": [
+                  "api",
+                  "clients",
+                  "1"
+                ]
+              },
+              "description": "Generated from cURL: curl --request PATCH \\\r\n  --url http://localhost:8001/api/clients/1 \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0' \\\r\n  --data '{\r\n    \"phone\": \"099992221111\"\r\n}'"
+            },
+            "response": []
+          },
+          {
+            "name": "Eliminar cliente",
+            "request": {
+              "method": "DELETE",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "body": {
+                "mode": "raw",
+                "raw": "{\r\n    \"phone\": \"099992221111\"\r\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "http://localhost:8001/api/clients/1",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8001",
+                "path": [
+                  "api",
+                  "clients",
+                  "1"
+                ]
+              },
+              "description": "Generated from cURL: curl --request DELETE \\\r\n  --url http://localhost:8001/api/clients/1 \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0' \\\r\n  --data '{\r\n    \"phone\": \"099992221111\"\r\n}'"
+            },
+            "response": []
+          }
+        ]
+      },
+      {
+        "name": "Account",
+        "item": [
+          {
+            "name": "Transactions",
+            "item": [
+              {
+                "name": "Crear una nueva transaccion",
+                "request": {
+                  "method": "POST",
+                  "header": [
+                    {
+                      "key": "Accept",
+                      "value": "*/*"
+                    },
+                    {
+                      "key": "Accept-Encoding",
+                      "value": "gzip, deflate, br"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "User-Agent",
+                      "value": "EchoapiRuntime/1.1.0"
+                    }
+                  ],
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\r\n    \"date\": \"2026-07-22T10:30:15Z\",\r\n    \"type\": \"Depósito\",\r\n    \"amount\": 50,\r\n    \"accountId\": 1\r\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  },
+                  "url": {
+                    "raw": "http://localhost:8000/api/transactions",
+                    "protocol": "http",
+                    "host": [
+                      "localhost"
+                    ],
+                    "port": "8000",
+                    "path": [
+                      "api",
+                      "transactions"
+                    ]
+                  },
+                  "description": "Generated from cURL: curl --request POST \\\r\n  --url http://localhost:8000/api/transactions \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0' \\\r\n  --data '{\r\n    \"date\": \"2026-07-22T10:30:15Z\",\r\n    \"type\": \"Depósito\",\r\n    \"amount\": 50,\r\n    \"accountId\": 1\r\n}'"
+                },
+                "response": []
+              },
+              {
+                "name": "Obtener reporte de transacciones por cliente y rango de fechas",
+                "request": {
+                  "method": "GET",
+                  "header": [
+                    {
+                      "key": "Accept",
+                      "value": "*/*"
+                    },
+                    {
+                      "key": "Accept-Encoding",
+                      "value": "gzip, deflate, br"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "User-Agent",
+                      "value": "EchoapiRuntime/1.1.0"
+                    }
+                  ],
+                  "url": {
+                    "raw": "http://localhost:8000/api/transactions/clients/1/report?dateTransactionStart=2026-07-22&dateTransactionEnd=2026-07-23",
+                    "protocol": "http",
+                    "host": [
+                      "localhost"
+                    ],
+                    "port": "8000",
+                    "path": [
+                      "api",
+                      "transactions",
+                      "clients",
+                      "1",
+                      "report"
+                    ],
+                    "query": [
+                      {
+                        "key": "dateTransactionStart",
+                        "value": "2026-07-22"
+                      },
+                      {
+                        "key": "dateTransactionEnd",
+                        "value": "2026-07-23"
+                      }
+                    ]
+                  },
+                  "description": "Generated from cURL: curl --request GET \\\r\n  --url 'http://localhost:8000/api/transactions/clients/1/report?dateTransactionStart=2026-07-22&dateTransactionEnd=2026-07-23' \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0'"
+                },
+                "response": []
+              },
+              {
+                "name": "Obtener todas las transacciones",
+                "request": {
+                  "method": "GET",
+                  "header": [
+                    {
+                      "key": "Accept",
+                      "value": "*/*"
+                    },
+                    {
+                      "key": "Accept-Encoding",
+                      "value": "gzip, deflate, br"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "User-Agent",
+                      "value": "EchoapiRuntime/1.1.0"
+                    }
+                  ],
+                  "url": {
+                    "raw": "http://localhost:8000/api/transactions",
+                    "protocol": "http",
+                    "host": [
+                      "localhost"
+                    ],
+                    "port": "8000",
+                    "path": [
+                      "api",
+                      "transactions"
+                    ]
+                  },
+                  "description": "Generated from cURL: curl --request GET \\\r\n  --url http://localhost:8000/api/transactions \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0'"
+                },
+                "response": []
+              },
+              {
+                "name": "Obtener una transaccion por ID",
+                "request": {
+                  "method": "GET",
+                  "header": [
+                    {
+                      "key": "Accept",
+                      "value": "*/*"
+                    },
+                    {
+                      "key": "Accept-Encoding",
+                      "value": "gzip, deflate, br"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "User-Agent",
+                      "value": "EchoapiRuntime/1.1.0"
+                    }
+                  ],
+                  "url": {
+                    "raw": "http://localhost:8000/api/transactions/1",
+                    "protocol": "http",
+                    "host": [
+                      "localhost"
+                    ],
+                    "port": "8000",
+                    "path": [
+                      "api",
+                      "transactions",
+                      "1"
+                    ]
+                  },
+                  "description": "Generated from cURL: curl --request GET \\\r\n  --url http://localhost:8000/api/transactions/1 \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0'"
+                },
+                "response": []
+              }
+            ]
+          },
+          {
+            "name": "Eliminar cuenta",
+            "request": {
+              "method": "DELETE",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "body": {
+                "mode": "raw",
+                "raw": "",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "http://localhost:8000/api/accounts/2",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8000",
+                "path": [
+                  "api",
+                  "accounts",
+                  "2"
+                ]
+              },
+              "description": "Generated from cURL: curl --request DELETE \\\r\n  --url http://localhost:8000/api/accounts/2 \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0' \\\r\n  --data '{\r\n    \"type\": \"Ahorros22\"\r\n}'"
+            },
+            "response": []
+          },
+          {
+            "name": "Obtener todas las cuentas",
+            "request": {
+              "method": "GET",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "url": {
+                "raw": "http://localhost:8000/api/accounts",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8000",
+                "path": [
+                  "api",
+                  "accounts"
+                ]
+              },
+              "description": "Generated from cURL: curl --request GET \\\r\n  --url http://localhost:8000/api/accounts \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0'"
+            },
+            "response": []
+          },
+          {
+            "name": "Obtener cuenta por ID",
+            "request": {
+              "method": "GET",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "url": {
+                "raw": "http://localhost:8000/api/accounts/1",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8000",
+                "path": [
+                  "api",
+                  "accounts",
+                  "1"
+                ]
+              },
+              "description": "Generated from cURL: curl --request GET \\\r\n  --url http://localhost:8000/api/accounts/1 \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0'"
+            },
+            "response": []
+          },
+          {
+            "name": "Crear cuenta",
+            "request": {
+              "method": "POST",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "body": {
+                "mode": "raw",
+                "raw": "{\r\n    \"number\": \"888801\",\r\n    \"type\": \"Ahorros\",\r\n    \"initialAmount\": 2000.0,\r\n    \"isActive\": true,\r\n    \"clientId\": 1\r\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "http://localhost:8000/api/accounts",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8000",
+                "path": [
+                  "api",
+                  "accounts"
+                ]
+              },
+              "description": "Generated from cURL: curl --request POST \\\r\n  --url http://localhost:8000/api/accounts \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0' \\\r\n  --data '{\r\n    \"number\": \"888801\",\r\n    \"type\": \"Ahorros\",\r\n    \"initialAmount\": 2000.0,\r\n    \"isActive\": true,\r\n    \"clientId\": 1\r\n}'"
+            },
+            "response": []
+          },
+          {
+            "name": "Actualizar cuenta",
+            "request": {
+              "method": "PUT",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "body": {
+                "mode": "raw",
+                "raw": "{\r\n    \"number\": \"888802\",\r\n    \"type\": \"Ahorros2\",\r\n    \"initialAmount\": 2011,\r\n    \"isActive\": true,\r\n    \"clientId\": 1\r\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "http://localhost:8000/api/accounts/1",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8000",
+                "path": [
+                  "api",
+                  "accounts",
+                  "1"
+                ]
+              },
+              "description": "Generated from cURL: curl --request PUT \\\r\n  --url http://localhost:8000/api/accounts/1 \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0' \\\r\n  --data '{\r\n    \"number\": \"888802\",\r\n    \"type\": \"Ahorros2\",\r\n    \"initialAmount\": 2011,\r\n    \"isActive\": true,\r\n    \"clientId\": 1\r\n}'"
+            },
+            "response": []
+          },
+          {
+            "name": "Actualizacion parcial de cuenta",
+            "request": {
+              "method": "PATCH",
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "*/*"
+                },
+                {
+                  "key": "Accept-Encoding",
+                  "value": "gzip, deflate, br"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "User-Agent",
+                  "value": "EchoapiRuntime/1.1.0"
+                }
+              ],
+              "body": {
+                "mode": "raw",
+                "raw": "{\r\n    \"type\": \"Ahorros22\"\r\n}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              },
+              "url": {
+                "raw": "http://localhost:8000/api/accounts/1",
+                "protocol": "http",
+                "host": [
+                  "localhost"
+                ],
+                "port": "8000",
+                "path": [
+                  "api",
+                  "accounts",
+                  "1"
+                ]
+              },
+              "description": "Generated from cURL: curl --request PATCH \\\r\n  --url http://localhost:8000/api/accounts/1 \\\r\n  --header 'Accept: */*' \\\r\n  --header 'Accept-Encoding: gzip, deflate, br' \\\r\n  --header 'Connection: keep-alive' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --header 'User-Agent: EchoapiRuntime/1.1.0' \\\r\n  --data '{\r\n    \"type\": \"Ahorros22\"\r\n}'"
+            },
+            "response": []
+          }
+        ]
+      }
+    ]
+  }
